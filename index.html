@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Jaguar</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Jaguar</h1>
+        <button onclick="cambiarTema()">Cambiar tema</button>
+    </header>
+
+    <section class="imagen">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/0a/Panthera_onca_at_the_Toronto_Zoo.jpg" 
+             alt="Jaguar en su hábitat natural">
+    </section>
+
+    <section class="descripcion">
+        <h2>Descripción</h2>
+        <p>
+            El jaguar es el felino más grande de América y el tercero más grande del mundo.
+            Es un animal fuerte, ágil y excelente nadador.
+        </p>
+
+        <button onclick="mostrarInfo()">Mostrar más información</button>
+        <p id="infoExtra" style="display:none;">
+            En Colombia habita principalmente en la Amazonía y el Chocó biogeográfico.
+        </p>
+    </section>
+
+    <section>
+        <h2>Características principales</h2>
+        <ul>
+            <li><strong>Hábitat:</strong> Selvas tropicales y bosques húmedos</li>
+            <li><strong>Alimentación:</strong> Carnívoro</li>
+            <li><strong>Comportamiento:</strong> Solitario y territorial</li>
+            <li><strong>Nombre científico:</strong> Panthera onca</li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>Fuente: National Geographic</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
